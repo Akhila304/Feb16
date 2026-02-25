@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task1</title>
+</head>
+<body>
+    <h2>Numbers from 1 to 10</h2>
+    <p id="demo1">  </p>
+        <script>
+            let text1="";
+            for(let i=1;i<=10;i++){
+                text1 +=  +i + "<br>" ;
+
+            }
+            document.getElementById("demo1").innerHTML=text1;
+        </script>
+        <!-------------------------------------------------->
+        <h2>Sum of Numbers</h2>
+        <p id="demo2"></p>
+        <script>
+            let N=5;
+            let sum=0;
+            for(let i1=1;i1<=N;i1++){
+                sum+=i1;
+            }
+            document.getElementById("demo2").innerHTML=sum;
+        </script>
+        <!----------------------------------------------->
+        <h2>Count Even Numbers</h2>
+        <p id="demo3"></p>
+        <script>
+            let count=0;
+            for(let i3=1;i3<=50;i3++){
+                if(i3%2==0){
+                    count++;
+                }
+            }
+            document.getElementById("demo3").innerHTML=count;
+        </script>
+ 
+</body>
+</html>

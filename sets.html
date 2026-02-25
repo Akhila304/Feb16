@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>create set from array</h2>
+
+<p id="demo"></p>
+<script>
+    // create a set
+    const letters=new Set(["a","b","c","d"]);
+    console.log(letters);
+
+    //display set size
+    document.getElementById("demo").innerHTML=letters.size;
+</script>
+
+<p id="demo1"></p>
+<script>
+    const letters1=new Set();
+    //create  a Set
+    letters1.add("a");
+    letters1.add("b");
+    letters1.add("c");
+    console.log(letters1)
+
+    //display set.size
+    document.getElementById("demo1").innerHTML=letters1.size;
+</script>
+<h2>JS Sets</h2>
+<p>add variables to set</p>
+<p id="demo2"></p>
+<script>
+
+    //create set
+    const letters2=new Set();
+    const a2="a";
+    const b2="b";
+    const c2="c";
+
+    //create variable to the set
+    letters2.add(a2);
+    letters2.add(b2);
+    letters2.add(c2);
+
+    //display set.size
+     document.getElementById("demo2").innerHTML=letters2.size;
+</script>
+
+<hr>
+<h2>JS value() method returns new iterator object containing all values in the set</h2>
+<p>iterating Set values:</p>
+<p id="demo3"></p>
+<script>
+    // create set
+    const letters3=new Set(["a","b","c"]);
+
+    //list all elements
+    let text3 ="";
+    for(const x of letters3.values()){
+        text3 += x +"<br>"
+    }
+    document.getElementById("demo3").innerHTML=text3;
+</script>
+
+</body>
+</html>

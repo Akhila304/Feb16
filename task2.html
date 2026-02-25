@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Check Positive or Negative</h2>
+    <p id="demo1"></p>
+    <script>
+        let num=-10;
+        if(num>0){
+            greeting="POSITIVE";
+        }else if(num<0){
+            greeting="NEGATIVE";
+        }else{
+            greeting="ZERO";
+        }
+        document.getElementById("demo1").innerHTML=greeting;
+    </script>
+
+    <!----------------->
+    <h2>Grade Calculator</h2>
+    <p id="demo2"></p>
+    <script>
+        let grade=60;
+        if(grade>75){
+            greeting="A";
+        }else if(grade<60){
+            greeting="C";
+        }else{
+            greeting="B";
+        }
+        document.getElementById("demo2").innerHTML=greeting;
+    </script>
+
+    <!----------->
+    <h2>Stop loop at First Negative Number</h2>
+    <p id="demo3"></p>
+    <script>
+        let arr=[5,10,15,-2,20];
+        let arr1="";
+        for(let i=0;i<arr.length;i++){
+            if(arr[i]<0){
+                break;
+                }
+                arr1+=arr[i] + " ";
+        }
+        document.getElementById("demo3").innerHTML=arr1;
+    </script>
+    <!--------------->
+    <h2>Skip Even Numbers</h2>
+    <p id="demo4"></p>
+    <script>
+        let arr2=[1,2,3,4,5,6];
+        let out2="";
+        for(i=0;i<arr2.length;i++){
+        if(arr2[i]%2==0){
+            continue;
+        }
+        out2+=arr2[i] + " ";
+        }
+        document.getElementById("demo4").innerHTML=out2;
+    </script>
+</body>
+</html>

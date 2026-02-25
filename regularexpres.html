@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>js  RE</h2>
+    <p id="demo"></p>
+    <!-------0824-205646
+    ------->
+    <script>
+        let text="Visit Microsoft!";
+        //let n=text.match(/microsoft/i);
+        let n=text.search(/microsoft/i);
+        document.getElementById("demo").innerHTML=n;
+    </script>
+
+        <h2>Do global search for "is" in string</h2>
+    <p id="demo1"></p>
+    <!-------------->
+    <script>
+        let text1="Is this all there is?";
+        let result=text1.match(/is/ig);
+    
+        document.getElementById("demo1").innerHTML=result;
+    </script>
+
+
+            <h2>Do multline search</h2>
+    <p id="demo2"></p>
+    <!-------------->
+    <script>
+        let text2="\nIs th\is it?";
+        let result2=text1.match(/is/img);
+    
+        document.getElementById("demo2").innerHTML= "Result is: " + result2;
+    </script>
+
+           
+    <p id="demo3"></p>
+    <!-------------->
+    <script>
+        let text3="Is this all there is?";
+        let result3=text3.match(/[he]/g);
+    
+        document.getElementById("demo3").innerHTML=result3;
+    </script>
+
+    <!------------------------->
+           <p id="demo4"></p>
+    <script>
+        let text4="123456789";
+        let result4=text4.match(/[1-4]/g);
+    
+        document.getElementById("demo4").innerHTML=result4;
+    </script>
+
+
+
+    <!------------------------------------>
+            <h2>Test method</h2>
+    <p id="p01">The best thing in life are free</p>
+            <p id="demo5"></p>
+    <script>
+        let text5=document.getElementById("p01").innerHTML;
+        const pattern= /e/;
+    
+        document.getElementById("demo5").innerHTML=pattern.test(text5);
+    </script>
+
+
+<!----------------------------------------------------->
+
+
+    <h2>ecec</h2>
+    <p id="demo6">
+    </p>
+    <script>
+        const obj= /e/.exec("The bst things in life are free!");
+        document.getElementById("demo6",).innerHTML=
+        "Found "+ obj[0] + " in position " + obj.index + " in the text: " + obj.input;
+       </script>
+
+</body>
+</html>

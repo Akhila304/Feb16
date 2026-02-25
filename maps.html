@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Creating a Map from an Array:</p>
+    <p id="demo"></p>
+    <script>
+        //create a Map
+        const fruits=new Map([
+        ["apples",500],
+        ["bananas",300],
+        ["oranges",200],
+        ]);
+        document.getElementById("demo").innerHTML=fruits.get("apples");
+    </script>   
+
+    <p id="demo1"></p>
+        <script>
+            //create map
+            const fruits1=new Map();
+
+            //set Map Values
+            fruits1.set("apples",500);
+            fruits1.set("bananas",300);
+            fruits1.set("oranges",200);
+             document.getElementById("demo1").innerHTML=fruits.get("oranges");
+
+        </script>
+
+        <h2>size method to check size</h2>
+            <p id="demo3"></p>
+    <script>
+        //create a Map
+        const fruits3=new Map([
+        ["apples",500],
+        ["bananas",300],
+        ["oranges",200],
+        ]);
+        document.getElementById("demo3").innerHTML=fruits3.size;
+    </script>
+
+
+            <h2>delete() method</h2>
+            <p id="demo4"></p>
+    <script>
+        //create a Map
+        const fruits4=new Map([
+        ["apples",500],
+        ["bananas",300],
+        ["oranges",200],
+        ]);
+        // delete an element
+        fruits4.delete("apples");
+        document.getElementById("demo4").innerHTML=fruits4.size;
+    </script>
+
+
+            <h2>has() method</h2>
+            <p id="demo5"></p>
+    <script>
+        //create a Map
+        const fruits5=new Map([
+        ["apples",500],
+        ["bananas",300],
+        ["oranges",200],
+        ]);
+        document.getElementById("demo5").innerHTML=fruits5.has("apples");
+    </script>
+
+
+            <h2>Entries() method</h2>
+            <p id="demo6"></p>
+    <script>
+        //create a Map
+        const fruits6=new Map([
+        ["apples",500],
+        ["bananas",300],
+        ["oranges",200],
+        ]);
+        let text6="";
+        for(const x of fruits6.entries()){
+            text6 +=x + "<br>"
+        }
+        document.getElementById("demo6").innerHTML=text6;
+    </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>display good day! if hour is less than 18:00</p>
+    <p id="demo">good eavening</p>
+    <script>
+        if(new Date().getHours()<18){
+            document.getElementById("demo".innerHTML)="good day!"
+        }
+    </script>
+    <p id="demo1"></p>
+    <script>
+        const hour=new Date().getHours();
+        let greeting;
+        if(hour>15){
+            greeting="good day";
+        }else{
+            greeting="good eavning";
+        }
+        document.getElementById("demo1".innerHTML)="greeting"
+    </script>
+    <p id="demo2"></p>
+        <script>
+        const time=new Date().getHours();
+        let greeting2;
+        if(time>10){
+            greeting="good morning";
+        }else if(time<18){
+            greeting2="good day";
+        }
+        else{
+            greeting2="good evening";
+        }
+        document.getElementById("demo2".innerHTML)="greeting"
+    </script>
+</body>
+</html>
